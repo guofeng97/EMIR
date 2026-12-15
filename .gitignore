@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tmp
+.env
+.env.*
+data/raw/
+data/processed/
+logs/
+result/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.log
+.DS_Store
